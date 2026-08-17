@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# 虚拟环境
+.venv/
+venv/
+env/
+
+# 数据库与本地数据
+data/
+*.db
+*.db-wal
+*.db-shm
+
+# 浏览器登录态（含 Cookie，绝不上传）
+crawler/browser_data/
+crawler/*_user_data_dir/
+crawler/data/
+
+# 日志与临时文件
+*.log
+temp_image/
+agent_zone/
+debug_tools/
+.refer/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# OS
+.DS_Store
+desktop.ini
+
+# Node
+node_modules/
+crawler/node_modules/
+
+# 构建产物
+dist/
+build/
+*.egg-info/

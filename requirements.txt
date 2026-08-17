@@ -1,0 +1,6 @@
+fastapi>=0.115
+uvicorn[standard]>=0.30
+sqlalchemy>=2.0
+numpy>=1.26
+scikit-learn>=1.5
+jieba>=0.42
